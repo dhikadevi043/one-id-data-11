@@ -1,0 +1,48 @@
+{
+  "title": "S2E3 - Whisky Business",
+  "description": "S2:E3 — Para kru disambut hangat di kota Whisky Peak yang menyukai bajak laut. Namun, tak lama kemudian, dengan adanya dua asasin yang berkeliaran, masalah pun datang.",
+  "tags": [
+    "Season 2",
+    "S2:E3"
+  ],
+  "sourceFile": "S02E003_WHISKY BUSINESS.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 582,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 665,
+      "default": false
+    }
+  ],
+  "posterSource": "netflix:S2E3",
+  "createdAt": "2026-01-01T11:50:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
